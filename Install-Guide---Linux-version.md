@@ -1,5 +1,5 @@
 ### Install:
-	Extract -> Run autogen.sh -> make ->(su/sudo) make install
+	Download source code -> Extract -> Run autogen.sh -> make ->(su/sudo) make install
 
 ### Dependencies:
 	'scrot' 'libcurl' 'libkeybinder3' 'libnotify' 'gtk3-dev'
