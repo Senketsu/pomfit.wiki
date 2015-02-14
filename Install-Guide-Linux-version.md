@@ -1,8 +1,8 @@
 ### Install:
-	Download source code -> Extract -> Run autogen.sh -> make ->(su/sudo) make install
+	Download [source code](https://github.com/Senketsu/pomfit/releases) -> Extract -> Run autogen.sh -> make ->(su/sudo) make install
 
 ### Dependencies:
-	'scrot' 'libcurl' 'libkeybinder3' 'libnotify' 'gtk3-dev'
+	'scrot' 'libcurl' 'libkeybinder3' 'libnotify' 'gtk3-dev' 'sqlite3'(dev package)
 * Names may slightly vary on different distributions
 * Assuming you have basic dev tools to build (automake , autoconf , gcc ...)
 
